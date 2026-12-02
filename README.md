@@ -37,5 +37,5 @@
 
 6. **Data visualisation avancée**
 	- Librairies Pandas, Plotly (express et graph_objects), Polars et NetworkX
-	- Graphiques : treemaps, cartes choroplèthes et nuage de points, Sankey, graphes (réseau)
-	- Datasets : Fortune 1000, communes françaises, GeoDataSource
+	- Graphiques : treemaps, cartes choroplèthes et nuage de points, Sankey, waterfall, funnel, graphes (réseau)
+	- Datasets : Fortune 1000, communes françaises, titanic, GeoDataSource
